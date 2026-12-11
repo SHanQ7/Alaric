@@ -11,7 +11,7 @@ function t2s(str) {
   return str.replace(regex, (char) => map[char] || char);
 }
 
-const invalidCityBlacklist = new Set(["", "东京都", "香港", "新加坡"]);
+const invalidCityBlacklist = new Set(["", "东京都", "東京都", "奇姆肯特", "首尔特别市", "香港", "新加坡"]);
 
 const country0 = "MUC";
 const region0 = "韦恩大厦";
@@ -110,9 +110,9 @@ function Region_check(para) {
     "圣地亚哥首都大区":"圣地亚哥大区",
     // CN - 中华人民共和国 - China - 东亚 - East Asia
     // 台湾 
-    "台湾省 or 台湾省": "台湾省",  "台北市": "台湾省", "Changhua": "台湾省", "Taichung City": "台湾省", "Taipei": "台湾省", "Taiwan": "台湾省", "Taoyuan": "台湾省", "Yunlin": "台湾省",
+    "台湾省 or 台湾省": "台湾省",  "台北市": "台湾省", "台中市": "台湾省", "彰化县": "台湾省", "Changhua": "台湾省", "Taichung City": "台湾省", "Taipei": "台湾省", "Taiwan": "台湾省", "Taoyuan": "台湾省", "Yunlin": "台湾省",
     // 香港
-    "葵青区":"香港特别行政区", "湾仔区":"香港特别行政区", "中西区":"香港特别行政区", "Kowloon":"香港特别行政区", "Sai Kung District":"香港特别行政区", "Sham Shui Po":"香港特别行政区", "Southern District": "香港特别行政区", "Tsuen Wan District":"香港特别行政区", "Wong Tai Sin":"香港特别行政区",
+    "观塘":"香港特别行政区", "葵青区":"香港特别行政区", "湾仔区":"香港特别行政区", "油尖旺区":"香港特别行政区", "中西区":"香港特别行政区", "Kowloon":"香港特别行政区", "Sai Kung District":"香港特别行政区", "Sham Shui Po":"香港特别行政区", "Southern District": "香港特别行政区", "Tsuen Wan District":"香港特别行政区", "Wong Tai Sin":"香港特别行政区",
     // CO - 哥伦比亚共和国 - Republic of Colombia - 南美洲 - South America
     "Bogota D.C.":"波哥大首都区",
     // CR - 哥斯达黎加共和国 - Republic of Costa Rica - 中美洲 - Central America
@@ -288,10 +288,10 @@ function City_check(para) {
     "Lampa":"兰帕",
 
     // CN - 中国台湾 
-    "高雄":"高雄市", "Changhua":"彰化县", "Keelung": "基隆市", "Taoyuan":"桃园区", "Yuanlin":"员林镇",
+    "高雄":"高雄市", "半线":"彰化县", "Changhua":"彰化县", "Keelung":"基隆市", "Taoyuan":"桃园区", "Yuanlin":"员林镇",
 
     // CN - 中国香港
-    "Mid Levels":"半山区",
+    "大角咀":"油尖旺区", "观塘":"观塘区", "葵涌":"葵青区", "湾仔":"湾仔区", "中环":"中西区", "Cheung Sha Wan":"深水埗区", "Sheung Wan":"中西区", "The Latitude":"黄大仙区", "Tseung Kwan O":"西贡区", "Tsuen Wan":"荃湾区", "Tsing Yi":"葵青区", "Mid Levels":"半山区", 
 
     // CZ - 捷克 - 南波希米亚州
     "České Budějovice":"捷克布杰约维采",
@@ -329,9 +329,6 @@ function City_check(para) {
     // GT - 危地马拉 - 危地马拉
     "Guatemala City":"危地马拉城",
 
-    // HK - 中国香港
-    "葵涌":"葵青区", "湾仔":"湾仔区", "中环":"中西区", "Cheung Sha Wan":"深水埗区", "Sheung Wan":"中西区", "The Latitude":"黄大仙区", "Tseung Kwan O":"西贡区", "Tsuen Wan":"荃湾区", "Tsing Yi":"葵青区",
-
     // HU - 匈牙利 - 佩斯州
     "Szigetszentmiklós":"锡盖特圣米克洛什市",
 
@@ -339,16 +336,16 @@ function City_check(para) {
     "Gubengairlangga":"泗水市", "Lamongan":"拉蒙岸县",
     
     // ID - 印度尼西亚 - 万丹省（西爪哇省）
-    "Kampungutan": "南丹格朗市",
+    "Kampungutan":"南丹格朗市",
 
     // ID - 印度尼西亚 - 雅加达
-    "Central Jakarta": "中雅加达行政市", "East Jakarta": "东雅加达市", "North Jakarta": "北雅加达市",
+    "Central Jakarta":"中雅加达行政市", "East Jakarta":"东雅加达市", "North Jakarta":"北雅加达市",
 
     // IL - 以色列 - 中央区
     "内坦亚":"沙龙分区", "Rosh Ha‘Ayin":"罗什艾因",
 
     // IL - 以色列 - 特拉维夫区
-    "Giv‘atayim": "吉瓦塔伊姆", "Or Yehuda":"奥尔耶胡达市",
+    "Giv‘atayim":"吉瓦塔伊姆", "Or Yehuda":"奥尔耶胡达市",
 
     // IN - 印度 - 恰蒂斯加尔邦
     "BILASPUR":"比拉斯布尔",
