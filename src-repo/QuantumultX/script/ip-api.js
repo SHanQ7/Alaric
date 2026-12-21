@@ -182,7 +182,7 @@ function Region_check(para) {
     // MU - 毛里求斯共和国 - Republic of Mauritius - 东非 - East Africa
     "Grand Port District":"大港区",
     // MY - 马来西亚 - Malaysia - 东南亚 - Southeast Asia
-    "Kuala Lumpur":"吉隆坡",
+    "森美兰":"森美兰州", "Kuala Lumpur":"吉隆坡",
     // NG - 尼日利亚联邦共和国 - Republic of Nigeria - 西非 - West Africa
     "Lagos":"拉各斯",
     // NL - 荷兰王国 - Kingdom of the Netherlands - 西欧 - Western Europe
@@ -454,6 +454,9 @@ function City_check(para) {
 
     // MX - 墨西哥 - 韦拉克鲁斯州
     "Huatusco":"瓦图斯科", "Fortín de las Flores":"福廷市",
+
+    // MY - 马来西亚 - 森美兰州
+    "花城": "芙蓉县",
 
     // NG - 尼日利亚 - 拉各斯
     "拉哥斯":"拉各斯",
