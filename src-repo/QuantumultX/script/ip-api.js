@@ -545,29 +545,32 @@ function City_check(para) {
     // UA - 乌克兰 - 赫梅利尼茨基州
     "Khmelnytskyi":"赫梅利尼茨基市",
 
-    // US - 美国 - 加利福尼亚州
-    "San Jose":"圣荷西",
+    // US - 美国 - 亚拉巴马州 (Alabama)
+    "Millry":"华盛顿县",
 
-    // US - 美国 - 弗吉尼亚州
-    "Ashburn":"阿什本", "Boydton":"博伊顿", "Reston":"雷斯顿",
+    // US - 美国 - 加利福尼亚州 (California)
+    "San Jose":"圣克拉拉县",
 
-    // US - 美国 - 德克萨斯州
-    "Aldine":"奥尔代恩", "Flower Mound":"弗洛尔蒙特",
+    // US - 美国 - 夏威夷州 (Hawaii)
+    "Kahului":"毛伊县", "'Ewa Beach":"火奴鲁鲁县",
 
-    // US - 美国 - 俄亥俄州
-    "Dublin":"都柏林", "Reynoldsburg":"雷诺兹堡",
+    // US - 美国 - 伊利诺伊州 (Illinois)
+    "Elk Grove Village":"库克县",
 
-    // US - 美国 - 纽约州
-    "Cheektowaga":"奇克托瓦加镇",
+    // US - 美国 - 新泽西州 (New Jersey)
+    "Piscataway":"米德尔塞克斯县", "Secaucus":"哈德逊县",
 
-    // US - 美国 - 新泽西州
-    "Piscataway":"皮斯卡特维镇", "Secaucus":"锡考克斯镇",
+    // US - 美国 - 纽约州 (New York)
+    "Cheektowaga": "伊利县",
 
-    // US - 美国 - 伊利诺伊州
-    "Elk Grove Village":"埃尔克格罗夫村",
+    // US - 美国 - 俄亥俄州 (Ohio)
+    "Dublin":"富兰克林县", "Reynoldsburg":"富兰克林县",
 
-    // US - 美国 - 夏威夷州
-    "Kahului":"卡胡卢伊", "'Ewa Beach":"火奴鲁鲁县",
+    // US - 美国 - 德克萨斯州 (Texas)
+    "Aldine":"哈里斯县", "Flower Mound":"登顿县",
+
+    // US - 美国 - 弗吉尼亚州 (Virginia)
+    "Ashburn":"劳登县", "Boydton":"梅克伦堡县", "Reston":"费尔法克斯县",
 
     // UZ - 乌兹别克斯坦
     "塔什干":"塔什干市",
